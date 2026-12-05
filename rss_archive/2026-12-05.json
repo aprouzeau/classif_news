@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-05",
+  "count": 4,
+  "articles": [
+    {
+      "source": "www.lemonde.fr",
+      "title": "A la Havane, derrière le survol d’un petit avion appelant à l’« indépendance du peuple cubain », la piste d’une initiative individuelle",
+      "description": "Le président Miguel Diaz-Canel a dénoncé une « provocation contre-révolutionnaire », au moment où les relations entre La Havane et Washington connaissent un regain de tensions. Mais, selon des autorités américaines, le pilote, parti depuis la Floride pour lancer des tracts, est un Canadien de 37 ans.",
+      "link": "https://www.lemonde.fr/international/article/2026/12/05/a-cuba-derriere-le-survol-d-un-petit-avion-appelant-a-l-independance-du-peuple-cubain-la-piste-d-une-initiative-individuelle_6818297_3211.html",
+      "published": "2026-12-05T02:32:18"
+    },
+    {
+      "source": "www.lemonde.fr",
+      "title": "Affaire Nvidia : le groupe reconnaît des « faiblesses importantes » dans ses contrôles internes ; Donald Trump continue de soutenir Jensen Huang",
+      "description": "Le patron du géant américain des puces d’intelligence artificielle doit de nouveau être entendu par des parlementaires américains, le 10 décembre, lors d’une audition à huis clos, devant la commission du renseignement de la Chambre des représentants.",
+      "link": "https://www.lemonde.fr/international/article/2026/12/05/affaire-nvidia-le-groupe-reconnait-des-faiblesses-importantes-dans-ses-controles-internes-donald-trump-continue-de-soutenir-jensen-huang_6818332_3210.html",
+      "published": "2026-12-05T00:42:11"
+    },
+    {
+      "source": "www.lemonde.fr",
+      "title": "Le pilote d’un avion de chasse américain F-16 a été secouru près de l’Iran, annonce Donald Trump",
+      "description": "Plusieurs médias américains rapportent que l’appareil se serait écrasé aux abords du détroit d’Ormuz. « Personne ne sait exactement ce qui est arrivé à l’avion », a pour sa part affirmé le président américain, ajoutant que le pilote était « en excellente forme ».",
+      "link": "https://www.lemonde.fr/international/article/2026/12/05/le-pilote-d-un-avion-de-chasse-americain-f-16-a-ete-secouru-pres-de-l-iran-annonce-donald-trump_6818365_3210.html",
+      "published": "2026-12-05T01:28:46"
+    },
+    {
+      "source": "www.lemonde.fr",
+      "title": "Billie Holiday, légende du jazz condamnée pour drogue dans les années 1940, graciée à titre posthume par Donald Trump",
+      "description": "Considérée comme l’une des plus grandes voix américaines du XXᵉ siècle, l’artiste, en proie à la toxicomanie, avait été condamnée en 1947 à une peine de prison d’un an et un jour en Pennsylvanie, pour détention de stupéfiants.",
+      "link": "https://www.lemonde.fr/international/article/2026/12/05/billie-holiday-legende-du-jazz-condamne-pour-drogue-dans-les-annees-1940-graciee-a-titre-posthume-par-donald-trump_6818398_3210.html",
+      "published": "2026-12-05T01:48:08"
+    }
+  ]
+}
