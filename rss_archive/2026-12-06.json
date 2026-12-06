@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-06",
+  "count": 2,
+  "articles": [
+    {
+      "source": "www.lemonde.fr",
+      "title": "La 40ᵉ édition du Téléthon récolte près de 84 millions d’euros de promesses de dons, un montant similaire à l’année précédente",
+      "description": "Les donateurs peuvent encore contribuer jusqu’au 11 décembre en appelant le 3637 ou sur le site telethon.fr, pour essayer d’approcher du record établi en 2006 avec 106 millions d’euros récoltés au total.",
+      "link": "https://www.lemonde.fr/sante/article/2026/12/06/la-40e-edition-du-telethon-recolte-pres-de-84-millions-d-euros-de-promesses-de-dons-un-montant-similaire-a-l-annee-precedente_6818728_1651302.html",
+      "published": "2026-12-06T02:44:53"
+    },
+    {
+      "source": "www.lefigaro.fr",
+      "title": "Présidentielle 2027 : Marine Le Pen assure qu’elle ne se représentera pas en cas de défaite",
+      "description": "La candidate du Rassemblement national s’est exprimée en marge d’un déplacement à Rome pour rencontrer Giorgia Meloni.",
+      "link": "https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-jean-luc-melenchon-meeting-havre-bruno-retailleau-raphael-glucksmann-fabien-roussel-20261205",
+      "published": "2026-12-06T01:26:55"
+    }
+  ]
+}
