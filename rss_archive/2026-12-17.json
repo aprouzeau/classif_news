@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-17",
+  "count": 6,
+  "articles": [
+    {
+      "source": "www.lemonde.fr",
+      "title": "Contre Vincent Bolloré, jugé pour corruption au Togo, la lourde charge du Parquet national financier",
+      "description": "Quatre ans de prison avec sursis et cinq ans d’interdiction de gérer une entreprise ont été requis, mercredi 16 décembre, à l’encontre de l’homme d’affaires, qui comparaît à Paris pour « corruption d’agent public étranger » et « complicité d’abus de confiance ».",
+      "link": "https://www.lemonde.fr/societe/article/2026/12/17/la-lourde-charge-du-parquet-national-financier-contre-vincent-bollore-juge-pour-corruption-au-togo_6822358_3224.html",
+      "published": "2026-12-17T01:04:44"
+    },
+    {
+      "source": "www.lefigaro.fr",
+      "title": "Décision de la Cour de cassation sur Le Pen : Mélenchon se dit «très surpris» par le calendrier judiciaire",
+      "description": "Le candidat insoumis a estimé mercredi que l’examen du pourvoi en cassation de Marine Le Pen, prévu le 4 mars, risquait de peser sur le scrutin présidentiel.",
+      "link": "https://www.lefigaro.fr/politique/decision-de-la-cour-de-cassation-sur-le-pen-melenchon-se-dit-tres-surpris-par-le-calendrier-judiciaire-20261217",
+      "published": "2026-12-17T01:19:49"
+    },
+    {
+      "source": "www.lefigaro.fr",
+      "title": "EN DIRECT - Présidentielle 2027 : Marine Le Pen prête à faire «campagne avec un boulet au pied» s’il «s’agit de sauver» la France",
+      "description": "La Cour de cassation doit statuer mercredi sur une question prioritaire de constitutionnalité (QPC) posée par Marine Le Pen dans le dossier des assistants d’eurodéputés de son parti, une étape importante mais non décisive pour sa candidature à l’Élysée.",
+      "link": "https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-marine-le-pen-david-lisnard-marine-tondelier-jean-luc-melenchon-20261216",
+      "published": "2026-12-17T01:22:02"
+    },
+    {
+      "source": "www.lefigaro.fr",
+      "title": "Présidentielle 2027 : Marine Le Pen «pense» qu’Éric Zemmour et Sarah Knafo finiront par «rejoindre» David Lisnard",
+      "description": "Invitée de BFMTV mercredi soir, la candidate du RN prédit une alliance entre ses rivaux de Reconquête et de Nouvelle Énergie, qui partagent, selon elle, «un certain nombre de points communs».",
+      "link": "https://www.lefigaro.fr/elections/presidentielles/candidats/presidentielle-2027-marine-le-pen-pense-qu-eric-zemmour-et-sarah-knafo-finiront-par-rejoindre-david-lisnard-20261216",
+      "published": "2026-12-17T00:10:36"
+    },
+    {
+      "source": "www.lefigaro.fr",
+      "title": "L'année 2026 devrait être l’année la plus chaude jamais enregistrée au Royaume-Uni",
+      "description": "Le pays a connu cette année son été le plus chaud, avec sept vagues de chaleur entre mai et septembre, ainsi qu’une sécheresse exceptionnelle.",
+      "link": "https://www.lefigaro.fr/sciences/l-annee-2026-devrait-etre-l-annee-la-plus-chaude-jamais-enregistree-au-royaume-uni-20261217",
+      "published": "2026-12-17T00:31:26"
+    },
+    {
+      "source": "www.lefigaro.fr",
+      "title": "Brésil : les recherches de 15 disparus dans le naufrage d’un bateau de pêche suspendues",
+      "description": "La Marine brésilienne a annoncé mercredi la suspension des recherches, une semaine après le naufrage d’un bateau de pêche au large de l’État du Rio Grande do Sul.",
+      "link": "https://www.lefigaro.fr/international/bresil-les-recherches-de-15-disparus-dans-le-naufrage-d-un-bateau-de-peche-suspendues-20261217",
+      "published": "2026-12-17T00:22:33"
+    }
+  ]
+}
