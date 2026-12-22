@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-22",
+  "count": 3,
+  "articles": [
+    {
+      "source": "www.lefigaro.fr",
+      "title": "John McEntee, le trublion MAGA que l’extrême droite américaine rêve d’avoir à la Maison-Blanche",
+      "description": "PORTRAIT - Cet ancien conseiller de Trump est devenu la star d’une frange radicale du mouvement MAGA qui voudrait en faire son candidat pour l’élection présidentielle de 2028.",
+      "link": "https://www.lefigaro.fr/international/john-mcentee-le-trublion-maga-que-l-extreme-droite-americaine-reve-d-avoir-a-la-maison-blanche-20261222",
+      "published": "2026-12-22T00:35:14"
+    },
+    {
+      "source": "www.lefigaro.fr",
+      "title": "Banques, multinationales, gouvernements : le monde submergé par une déferlante de cyberattaques à l’approche de Noël",
+      "description": "RÉCIT - D’Ikea à Cdiscount en passant par la poste belge, le secteur bancaire et la grande distribution française, les victimes de cyberattaques se multiplient ces derniers jours. Avec une responsable toute désignée : l’IA.",
+      "link": "https://www.lefigaro.fr/secteur/high-tech/banques-multinationales-gouvernements-le-monde-submerge-par-une-deferlante-de-cyberattaques-a-l-approche-de-noel-20261221",
+      "published": "2026-12-22T00:43:05"
+    },
+    {
+      "source": "www.lefigaro.fr",
+      "title": "Football : Neymar prolonge son contrat avec Santos jusqu’à fin 2027",
+      "description": "L’attaquant brésilien a prolongé lundi son contrat avec son club formateur, qui effectuera son retour l’an prochain en Copa Libertadores.",
+      "link": "https://www.lefigaro.fr/sports/football/football-neymar-prolonge-son-contrat-avec-santos-jusqu-a-fin-2027-20261222",
+      "published": "2026-12-22T00:57:47"
+    }
+  ]
+}
