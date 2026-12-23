@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-23",
+  "count": 5,
+  "articles": [
+    {
+      "source": "www.lemonde.fr",
+      "title": "EN DIRECT, guerre en Ukraine : six personnes tuées lors de frappes russes sur Zaporijia ; un mort à Kiev visée par une attaque de missiles",
+      "description": "Quatorze personnes ont aussi été blessées dans la capitale ukrainienne, a rapporté en soirée le maire, Vitali Klitschko. Et selon le service d’Etat pour les situations d’urgence ukrainien, Zaporijia a subi des frappes russes pendant « près de trois heures », un peu plus tôt, mardi.",
+      "link": "https://www.lemonde.fr/international/live/2026/12/23/en-direct-guerre-en-ukraine-six-personnes-tuees-lors-de-frappes-russes-sur-zaporijia-kiev-visee-par-une-attaque-de-missiles-balistiques_6823647_3210.html",
+      "published": "2026-12-23T00:07:19"
+    },
+    {
+      "source": "www.lefigaro.fr",
+      "title": "Mort de Clint Eastwood, légende du cinéma américain, à l’âge de 96 ans",
+      "description": "L’acteur et cinéaste oscarisé est décédé à l’âge de 96 ans, a rapporté mardi le New York Times.",
+      "link": "https://www.lefigaro.fr/cinema/clint-eastwood-geant-de-hollywood-est-mort-a-l-age-de-96-ans-20261223",
+      "published": "2026-12-23T01:53:33"
+    },
+    {
+      "source": "www.lefigaro.fr",
+      "title": "Guerre en Iran : Donald Trump assure que les États-Unis et Israël n’ont «pas de plan immédiat»",
+      "description": "Le président américain s’est exprimé mardi à l’issue de sa rencontre en Floride avec le nouveau premier ministre israélien, Gadi Eisenkot.",
+      "link": "https://www.lefigaro.fr/international/guerre-en-iran-donald-trump-assure-que-les-etats-unis-et-israel-n-ont-pas-de-plan-immediat-20261223",
+      "published": "2026-12-23T00:19:41"
+    },
+    {
+      "source": "www.lefigaro.fr",
+      "title": "La Corée du Sud annonce un plan pour délocaliser la Banque centrale et d’autres institutions à Sejong",
+      "description": "Le gouvernement sud-coréen a annoncé mercredi le transfert de 27 institutions, dont la Banque centrale, vers Sejong, située à 120 kilomètres au sud de Séoul.",
+      "link": "https://www.lefigaro.fr/conjoncture/la-coree-du-sud-annonce-un-plan-pour-delocaliser-la-banque-centrale-et-d-autres-institutions-a-sejong-20261223",
+      "published": "2026-12-23T01:36:27"
+    },
+    {
+      "source": "www.lefigaro.fr",
+      "title": "Japon : le déraillement d’un train à Tokyo fait plusieurs blessés",
+      "description": "L’accident s’est produit mercredi dans l’est de la capitale japonaise. Selon la chaîne publique NHK, trois personnes pourraient avoir été blessées.",
+      "link": "https://www.lefigaro.fr/international/japon-un-train-deraille-a-tokyo-plusieurs-blesses-20261223",
+      "published": "2026-12-23T01:17:40"
+    }
+  ]
+}
