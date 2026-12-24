@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-24",
+  "count": 5,
+  "articles": [
+    {
+      "source": "www.lefigaro.fr",
+      "title": "Guerre en Ukraine : Donald Trump dit s’attendre à ce que Kiev et Moscou «respectent pleinement» la trêve de Noël",
+      "description": "Le président américain a salué mercredi soir l’entrée en vigueur du cessez-le-feu de Noël, après une journée marquée par d’intenses bombardements russes.",
+      "link": "https://www.lefigaro.fr/international/guerre-en-ukraine-donald-trump-dit-s-attendre-a-ce-que-kiev-et-moscou-respectent-pleinement-la-treve-de-noel-20261224",
+      "published": "2026-12-24T00:00:22"
+    },
+    {
+      "source": "www.lefigaro.fr",
+      "title": "Pantin : un homme défenestre les jumelles de 3 mois de son ex-compagne, leur pronostic vital engagé",
+      "description": "Les bébés, entre la vie et la mort, ont été pris en charge par les sapeurs-pompiers, tandis que l’homme a été passé à tabac par des témoins.",
+      "link": "https://www.lefigaro.fr/faits-divers/pantin-un-homme-defenestre-les-jumelles-de-3-mois-de-son-ex-compagne-leur-pronostic-vital-engage-20261223",
+      "published": "2026-12-24T00:21:42"
+    },
+    {
+      "source": "www.lefigaro.fr",
+      "title": "Guerre en Ukraine : des Thaïlandais sont «volontairement» partis combattre en Russie, affirme Bangkok",
+      "description": "Le ministre thaïlandais des Affaires étrangères affirme avoir recensé 43 ressortissants recrutés pour combattre aux côtés des forces russes en Ukraine, dont un est mort et un autre porté disparu.",
+      "link": "https://www.lefigaro.fr/international/guerre-en-ukraine-des-thailandais-sont-volontairement-partis-combattre-en-russie-affirme-bangkok-20261224",
+      "published": "2026-12-24T00:45:14"
+    },
+    {
+      "source": "www.lefigaro.fr",
+      "title": "L’action Nissan s’envole à la Bourse de Tokyo après des informations sur un partenariat avec Toyota",
+      "description": "L’action du constructeur automobile japonais a bondi de plus de 13 % jeudi à la Bourse de Tokyo, après des informations de presse faisant état de discussions avec Toyota.",
+      "link": "https://www.lefigaro.fr/conjoncture/l-action-nissan-s-envole-a-la-bourse-de-tokyo-apres-des-informations-sur-un-partenariat-avec-toyota-20261224",
+      "published": "2026-12-24T00:55:44"
+    },
+    {
+      "source": "www.lefigaro.fr",
+      "title": "Le Royaume-Uni interdit le survol de 155 nouveaux sites militaires et industriels par des drones",
+      "description": "Après plusieurs incidents sur des bases militaires, Londres vient d’autoriser les agents chargés de la sécurité des sites à neutraliser les drones jugés menaçants, sans intervention de la police.",
+      "link": "https://www.lefigaro.fr/international/le-royaume-uni-interdit-le-survol-de-155-nouveaux-sites-militaires-et-industriels-par-des-drones-20261224",
+      "published": "2026-12-24T00:11:39"
+    }
+  ]
+}
