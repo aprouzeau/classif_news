@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-28",
+  "count": 3,
+  "articles": [
+    {
+      "source": "www.lemonde.fr",
+      "title": "Donald Trump juge « extrêmement néfaste et dangereuse » la loi restreignant les exportations de puces informatiques",
+      "description": "Le président américain redoute notamment que ce texte, qu’il ne signera pas mais qu’il laissera « suivre son cours », sans mettre son veto, ne porte « gravement atteinte » aux relations entre Washington et Pékin.",
+      "link": "https://www.lemonde.fr/international/article/2026/12/28/donald-trump-juge-extremement-nefaste-et-dangereuse-la-loi-restreignant-les-exportations-de-puces-informatiques_6825955_3210.html",
+      "published": "2026-12-28T01:08:12"
+    },
+    {
+      "source": "www.lefigaro.fr",
+      "title": "Cuba clame son «droit légitime» à se défendre face à une attaque américaine",
+      "description": "Depuis plusieurs semaines, des médias américains évoquent la possibilité que Donald Trump ordonne une opération militaire pour renverser le gouvernement communiste cubain.",
+      "link": "https://www.lefigaro.fr/international/cuba-clame-son-droit-legitime-a-se-defendre-face-a-une-attaque-americaine-20261228",
+      "published": "2026-12-28T01:07:18"
+    },
+    {
+      "source": "www.lefigaro.fr",
+      "title": "«Soutenir la libération» de Cuba est un «devoir moral», estime l'Argentin Milei",
+      "description": "Alors que les médias américains bruissent de détails sur une possible intervention américaine, Milei a justifié sa position en disant que «la dictature cubaine (avait) été particulièrement cruelle avec sa population».",
+      "link": "https://www.lefigaro.fr/international/soutenir-la-liberation-de-cuba-est-un-devoir-moral-estime-l-argentin-milei-20261228",
+      "published": "2026-12-28T00:04:39"
+    }
+  ]
+}
