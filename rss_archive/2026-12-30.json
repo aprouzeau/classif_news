@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-30",
+  "count": 3,
+  "articles": [
+    {
+      "source": "www.lemonde.fr",
+      "title": "Le Brésil, interdit d’exporter sa viande et son miel vers l’Union européenne, envisage des mesures de « réciprocité »",
+      "description": "Brasilia dénonce un traitement discriminatoire de l’UE et menace d’utiliser tous les recours juridiques pour défendre ses exportations agricoles.",
+      "link": "https://www.lemonde.fr/economie/article/2026/12/30/le-bresil-interdit-d-exporter-sa-viande-et-son-miel-vers-l-union-europeenne-envisage-des-mesures-de-reciprocite_6826417_3234.html",
+      "published": "2026-12-30T00:36:25"
+    },
+    {
+      "source": "www.lemonde.fr",
+      "title": "Congo-Brazzaville : libération de Jean-Marie Michel Mokoko et André Okombi Salissa, figures de l’opposition graciées par le président Denis Sassou Nguesso",
+      "description": "Les deux hommes, ex-chef d’Etat-major et ancien ministre, tous deux candidats à l’élection présidentielle de 2016, avaient été condamnés en 2018 et 2019 à vingt ans de prison.",
+      "link": "https://www.lemonde.fr/international/article/2026/12/30/congo-brazzaville-liberation-de-jean-marie-michel-mokoko-et-andre-okombi-salissa-figures-de-l-opposition-graciees-par-le-president-denis-sassou-nguesso_6826384_3211.html",
+      "published": "2026-12-30T01:14:45"
+    },
+    {
+      "source": "www.lefigaro.fr",
+      "title": "EN DIRECT - Frappes américaines à Cuba : Trump juge «extrêmement bonnes» les discussions menées par Rubio avec La Havane",
+      "description": "Le président américain a assuré que son secrétaire d’État échangeait «quotidiennement» avec des responsables cubains, auxquels il a exposé les «conditions» de Washington.",
+      "link": "https://www.lefigaro.fr/international/en-direct-frappes-americaines-a-cuba-l-ile-communiste-sous-la-menace-de-nouvelles-attaques-20261229",
+      "published": "2026-12-30T02:15:03"
+    }
+  ]
+}
