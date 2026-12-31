@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-31",
+  "count": 4,
+  "articles": [
+    {
+      "source": "www.lemonde.fr",
+      "title": "Au moins 37 morts en lien avec une vague de chaleur extrême dans le nord-ouest de l’Argentine ; jusqu’à 55 °C relevés",
+      "description": "Dans la province de Jujuy, frontalière du Chili et de la Bolivie, où le bilan humain est le plus lourd, « on a atteint des températures qu’on n’avait vraiment jamais connues jusqu’ici », a déclaré le responsable de l’autorité sanitaire locale.",
+      "link": "https://www.lemonde.fr/international/article/2026/12/31/au-moins-37-morts-en-lien-avec-une-vague-de-chaleur-extreme-dans-le-nord-ouest-de-l-argentine-jusqu-a-55-c-releves_6826681_3210.html",
+      "published": "2026-12-31T01:18:45"
+    },
+    {
+      "source": "www.lefigaro.fr",
+      "title": "Guerre en Iran : Donald Trump réunit ses conseillers à Mar-a-Lago et envisage de nouvelles frappes",
+      "description": "Selon Axios et CBS, le président américain a convoqué de hauts responsables, mercredi, en Floride. Aucune décision n’aurait encore été prise.",
+      "link": "https://www.lefigaro.fr/international/guerre-en-iran-donald-trump-reunit-ses-conseillers-a-mar-a-lago-et-envisage-de-nouvelles-frappes-20261231",
+      "published": "2026-12-31T01:16:43"
+    },
+    {
+      "source": "www.lefigaro.fr",
+      "title": "IA : Anthropic a résisté à une cyberattaque, affirme son patron Dario Amodei, après le vol de code chez Google",
+      "description": "Dario Amodei a toutefois reconnu la nécessité de renforcer sa sécurité informatique.",
+      "link": "https://www.lefigaro.fr/secteur/high-tech/ia-anthropic-a-resiste-a-une-cyberattaque-affirme-son-patron-dario-amodei-apres-le-vol-de-code-chez-google-20261231",
+      "published": "2026-12-31T00:27:27"
+    },
+    {
+      "source": "www.lefigaro.fr",
+      "title": "Arabie saoudite : explosion entendue à Ryad, les autorités appellent les habitants à se mettre à l’abri",
+      "description": "Les rebelles houthistes du Yémen avaient menacé de prendre pour cible un gratte-ciel emblématique de la capitale saoudienne.",
+      "link": "https://www.lefigaro.fr/international/arabie-saoudite-explosion-entendue-a-ryad-les-autorites-appellent-les-habitants-a-se-mettre-a-l-abri-20261231",
+      "published": "2026-12-31T00:25:11"
+    }
+  ]
+}
