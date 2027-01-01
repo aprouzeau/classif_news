@@ -1,0 +1,55 @@
+{
+  "date": "2027-01-01",
+  "count": 7,
+  "articles": [
+    {
+      "source": "www.lemonde.fr",
+      "title": "Cyberattaques en série contre les services publics : le gouvernement annonce une réunion de crise lundi",
+      "description": "En réaction à ces intrusions répétées, qui peuvent mener à des vols de données personnelles, l’exécutif a décidé d’interrompre certains services numériques, « le temps de corriger les failles et d’empêcher la propagation de l’attaque ».",
+      "link": "https://www.lemonde.fr/pixels/article/2027/01/01/cyberattaques-en-serie-contre-les-services-publics-le-gouvernement-annonce-une-reunion-de-crise-lundi_6827110_4408996.html",
+      "published": "2027-01-01T01:32:30"
+    },
+    {
+      "source": "www.lemonde.fr",
+      "title": "Washington augmente les droits de douane sur les voitures provenant du Canada, Ottawa dénonce des mesures « injustifiées »",
+      "description": "Un autre décret présidentiel met en place un taux réduit à 10 % pour les constructeurs qui entameraient des démarches pour augmenter ou créer des capacités de production aux Etats-Unis, avant la fin de l’année 2027.",
+      "link": "https://www.lemonde.fr/international/article/2027/01/01/washington-augmente-les-droits-de-douane-sur-les-voitures-provenant-du-canada-ottawa-denonce-des-mesures-injustifiees_6827143_3210.html",
+      "published": "2027-01-01T01:56:56"
+    },
+    {
+      "source": "www.lefigaro.fr",
+      "title": "Nouvel An : une vingtaine de blessés dans l’explosion d’un feu de joie dans l’Oise",
+      "description": "D’importants moyens de secours ont été mobilisés à Montataire, près de Creil. L’origine de l’explosion demeure à ce stade inconnue, selon la préfecture de l’Oise.",
+      "link": "https://www.lefigaro.fr/flash-actu/nouvel-an-une-vingtaine-de-blesses-dans-l-explosion-d-un-feu-de-joie-dans-l-oise-20270101",
+      "published": "2027-01-01T02:01:56"
+    },
+    {
+      "source": "www.lefigaro.fr",
+      "title": "En Guyane, Sébastien Lecornu réveillonne avec les forces armées",
+      "description": "À l’occasion de cette visite éclair, le premier ministre a détaillé plusieurs engagements du gouvernement en faveur du territoire marqué par la pauvreté, le chômage et la criminalité.",
+      "link": "https://www.lefigaro.fr/politique/en-guyane-sebastien-lecornu-reveillonne-avec-les-forces-armees-20261231",
+      "published": "2027-01-01T00:56:29"
+    },
+    {
+      "source": "www.lefigaro.fr",
+      "title": "Sydney, Vienne, Dubaï : les images des festivités du Nouvel An dans le monde",
+      "description": "Feux d’artifice géants, cérémonies traditionnelles, bain du réveillon… Le passage à l’année 2027 a été célébré aux quatre coins du monde au rythme de festivités hautes en couleur.",
+      "link": "https://www.lefigaro.fr/international/sydney-tokyo-dubai-les-images-des-festivites-du-nouvel-an-dans-le-monde-20261231",
+      "published": "2027-01-01T00:12:53"
+    },
+    {
+      "source": "www.lefigaro.fr",
+      "title": "Après sa frappe à Cuba, Donald Trump exhume une loi anticommuniste de la Guerre froide",
+      "description": "Cette initiative intervient alors que la gauche du Parti démocrate a vivement condamné l’intervention militaire américaine.",
+      "link": "https://www.lefigaro.fr/international/apres-sa-frappe-a-cuba-donald-trump-exhume-une-loi-anticommuniste-de-la-guerre-froide-20270101",
+      "published": "2027-01-01T00:28:14"
+    },
+    {
+      "source": "www.lefigaro.fr",
+      "title": "C’est officiel : les Britanniques nés à partir de 2009 ne pourront jamais acheter légalement de cigarettes",
+      "description": "À compter de ce vendredi 1er janvier, les commerces britanniques ne pourront plus vendre de produits à base de tabac aux personnes nées à partir du 1er janvier 2009. Et ce, même lorsqu’elles auront atteint la majorité.",
+      "link": "https://www.lefigaro.fr/international/c-est-officiel-les-britanniques-nes-a-partir-de-2009-ne-pourront-jamais-acheter-legalement-de-cigarettes-20270101",
+      "published": "2027-01-01T00:19:57"
+    }
+  ]
+}
