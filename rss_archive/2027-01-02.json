@@ -1,0 +1,34 @@
+{
+  "date": "2027-01-02",
+  "count": 4,
+  "articles": [
+    {
+      "source": "www.lefigaro.fr",
+      "title": "EN DIRECT - Iran : les frappes américano-israéliennes ont visé des hauts responsables, Trump affirme que l’attaque est «loin d’être terminée»",
+      "description": "Une nouvelle salve de frappes a été lancée par les États-Unis et Israël ce vendredi soir, une attaque «rarement vue dans l’ère militaire moderne», selon Donald Trump. L’Iran a juré de «mettre à genoux» les États-Unis et Israël après leur attaque.",
+      "link": "https://www.lefigaro.fr/international/en-direct-guerre-en-iran-de-nouvelles-frappes-americano-israeliennes-auraient-ete-lancees-20270101",
+      "published": "2027-01-02T02:24:03"
+    },
+    {
+      "source": "www.lefigaro.fr",
+      "title": "Donald Trump relance la guerre contre l’Iran et défie le Congrès démocrate",
+      "description": "RÉCIT - La reprise des bombardements, moins de quarante-huit heures avant que le Congrès ne passe sous le contrôle d’une majorité démocrate, est un geste de défi du président américain à ses adversaires.",
+      "link": "https://www.lefigaro.fr/international/donald-trump-relance-la-guerre-contre-l-iran-et-defie-le-congres-democrate-20270102",
+      "published": "2027-01-02T01:17:33"
+    },
+    {
+      "source": "www.lefigaro.fr",
+      "title": "États-Unis : les démocrates présenteront une loi pour mettre fin à la guerre en Iran la semaine prochaine",
+      "description": "Hakeem Jeffries annonce un texte contraignant à la Chambre des représentants dès la semaine prochaine. Au Sénat, Chuck Schumer réclame la fin «immédiate» de la guerre, après les nouvelles frappes américaines.",
+      "link": "https://www.lefigaro.fr/international/etats-unis-les-democrates-presenteront-un-texte-pour-mettre-fin-a-la-guerre-en-iran-des-la-semaine-prochaine-20270102",
+      "published": "2027-01-02T00:37:06"
+    },
+    {
+      "source": "www.liberation.fr",
+      "title": "Les États-Unis et Israël ont à nouveau frappé l’Iran dans la nuit de vendredi à samedi",
+      "description": "Donald Trump a confirmé que son pays avait ciblé Téhéran, qualifiant l’attaque de «rarement vue dans l’ère militaire moderne», et menaçant d’«anéantir» le secteur énergétique iranien en cas de riposte.",
+      "link": "https://www.liberation.fr/international/moyen-orient/les-etats-unis-et-israel-ont-a-nouveau-frappe-liran-dans-la-nuit-de-vendredi-a-samedi-20270102_JDKQYVSJYFAG3PU4LX7BPZWMSE/",
+      "published": "2027-01-02T01:31:20"
+    }
+  ]
+}
